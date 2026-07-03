@@ -1,0 +1,32 @@
+[
+  {
+    "class": "10th Grade",
+    "schedule": {
+      "Monday": [
+        { "period": 1, "time": "09:00 AM - 09:45 AM", "subject": "Mathematics", "teacher": "Mr. Harrison" },
+        { "period": 2, "time": "09:45 AM - 10:30 AM", "subject": "Science", "teacher": "Mrs. Davis" },
+        { "period": 3, "time": "10:45 AM - 11:30 AM", "subject": "English", "teacher": "Ms. Taylor" }
+      ],
+      "Tuesday": [
+        { "period": 1, "time": "09:00 AM - 09:45 AM", "subject": "History", "teacher": "Mr. Clark" },
+        { "period": 2, "time": "09:45 AM - 10:30 AM", "subject": "Mathematics", "teacher": "Mr. Harrison" },
+        { "period": 3, "time": "10:45 AM - 11:30 AM", "subject": "Geography", "teacher": "Mrs. Evans" }
+      ],
+      "Wednesday": [
+        { "period": 1, "time": "09:00 AM - 09:45 AM", "subject": "Science", "teacher": "Mrs. Davis" },
+        { "period": 2, "time": "09:45 AM - 10:30 AM", "subject": "English", "teacher": "Ms. Taylor" },
+        { "period": 3, "time": "10:45 AM - 11:30 AM", "subject": "Mathematics", "teacher": "Mr. Harrison" }
+      ],
+      "Thursday": [
+        { "period": 1, "time": "09:00 AM - 09:45 AM", "subject": "Geography", "teacher": "Mrs. Evans" },
+        { "period": 2, "time": "09:45 AM - 10:30 AM", "subject": "Science", "teacher": "Mrs. Davis" },
+        { "period": 3, "time": "10:45 AM - 11:30 AM", "subject": "History", "teacher": "Mr. Clark" }
+      ],
+      "Friday": [
+        { "period": 1, "time": "09:00 AM - 09:45 AM", "subject": "English", "teacher": "Ms. Taylor" },
+        { "period": 2, "time": "09:45 AM - 10:30 AM", "subject": "Mathematics", "teacher": "Mr. Harrison" },
+        { "period": 3, "time": "10:45 AM - 11:30 AM", "subject": "Physical Education", "teacher": "Mr. Miller" }
+      ]
+    }
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "student_id": "STD101",
+    "name": "Alice Johnson",
+    "semester": "Semester 1",
+    "marks": {
+      "Mathematics": { "score": 88, "grade": "A" },
+      "Science": { "score": 92, "grade": "A+" },
+      "English": { "score": 85, "grade": "A" },
+      "History": { "score": 78, "grade": "B" },
+      "Geography": { "score": 83, "grade": "B+" }
+    }
+  }
+]

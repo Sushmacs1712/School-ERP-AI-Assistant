@@ -1,0 +1,11 @@
+[
+  {
+    "student_id": "STD101",
+    "class": "10th Grade",
+    "assignments": [
+      { "id": "HW-001", "subject": "Mathematics", "title": "Quadratic Equations Worksheet", "due_date": "2026-07-04", "status": "Pending" },
+      { "id": "HW-002", "subject": "Science", "title": "Photosynthesis Lab Report", "due_date": "2026-07-04", "status": "Completed" },
+      { "id": "HW-003", "subject": "English", "title": "Essay on To Kill a Mockingbird", "due_date": "2026-07-06", "status": "Pending" }
+    ]
+  }
+]

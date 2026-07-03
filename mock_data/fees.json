@@ -1,0 +1,19 @@
+[
+  {
+    "student_id": "STD101",
+    "name": "Alice Johnson",
+    "academic_year": "2026-2027",
+    "total_fee": 5000,
+    "paid_fee": 4200,
+    "pending_fee": 800,
+    "status": "Partially Paid",
+    "payment_history": [
+      { "date": "2026-04-10", "amount": 1500, "method": "Credit Card", "invoice": "INV-001", "status": "Paid" },
+      { "date": "2026-05-12", "amount": 1500, "method": "Bank Transfer", "invoice": "INV-002", "status": "Paid" },
+      { "date": "2026-06-08", "amount": 1200, "method": "UPI", "invoice": "INV-003", "status": "Paid" }
+    ],
+    "installments": [
+      { "due_date": "2026-07-15", "amount": 800, "status": "Unpaid" }
+    ]
+  }
+]

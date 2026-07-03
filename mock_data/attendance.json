@@ -1,0 +1,15 @@
+[
+  {
+    "student_id": "STD101",
+    "name": "Alice Johnson",
+    "attendance_percentage": 92.5,
+    "total_classes": 120,
+    "present_classes": 111,
+    "absent_classes": 9,
+    "monthly_records": {
+      "June": { "present": 20, "absent": 2 },
+      "May": { "present": 22, "absent": 1 },
+      "April": { "present": 21, "absent": 3 }
+    }
+  }
+]
